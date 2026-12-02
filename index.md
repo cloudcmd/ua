@@ -24,7 +24,7 @@ styles:
 hideDownloadButtons: true
 ---
 
-# Cloud Commander 19.24.6
+# Cloud Commander 19.25.0
 
 ### [Головна][MainURL] [Блог][BlogURL] [Підтримати](SupportURL)
 
@@ -491,6 +491,7 @@ services:
 
 Історія версій
 ---------------
+- *2026.12.02*, **[v19.25.0](//github.com/coderaiser/cloudcmd/releases/tag/v19.25.0)**
 - *2026.11.26*, **[v19.24.6](//github.com/coderaiser/cloudcmd/releases/tag/v19.24.6)**
 - *2026.11.26*, **[v19.24.5](//github.com/coderaiser/cloudcmd/releases/tag/v19.24.5)**
 - *2026.11.25*, **[v19.24.4](//github.com/coderaiser/cloudcmd/releases/tag/v19.24.4)**
